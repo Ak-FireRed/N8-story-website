@@ -1,0 +1,368 @@
+* {
+    margin: 0; 
+    padding: 0;
+}
+        
+        body 
+        {
+            background-color: #522238;
+            font-family: Georgia, serif;
+            margin: 0;
+            padding: 2.5rem;
+        }
+
+        /* main */
+        table.main-card 
+        {
+            width: 55rem;
+            margin: 0 auto;
+            background-color: #F2D8DC;
+            border-radius: 1.25rem;
+            border-collapse: collapse;
+        }
+
+        /* Left side column */
+        td.left-side 
+        {
+            width: 55%;
+            padding: 2.5rem;
+            vertical-align: top;
+        }
+
+        /* Right side column (the pictures) */
+        td.right-side 
+        {
+            width: 45%;
+            background-color: #8F3D63;
+            padding: 2rem;
+            vertical-align: top;
+            border-top-right-radius: 1.25rem;
+        }
+
+        /* Bottom Navigation / Sitemap Bar spanning both columns */
+        td.bottom-nav 
+        {
+            background-color: #3B1626;
+            text-align: center;
+            padding: 1.2rem;
+            border-bottom-left-radius: 1.25rem;
+            border-bottom-right-radius: 1.25rem;
+        }
+
+        td.bottom-nav a 
+        {
+            color: #F2D8DC;
+            text-decoration: none;
+            margin: 0 0.75rem;
+            font-size: 0.875rem;
+            font-weight: bold;
+        }
+
+        td.bottom-nav a:hover 
+        {
+            text-decoration: underline;
+        }
+
+        /* Top links */
+        .signin-container 
+        {
+            margin-bottom: 1.5rem;
+            font-size: 0.875rem;
+        }
+
+        .back-link 
+        {
+            color: #73304F;
+            text-decoration: none;
+        }
+
+        .signin 
+        {
+            float: right;
+            color: #BF416F;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Headings and text */
+        h1 
+        {
+            color: #BF416F;
+            margin-bottom: 0.2rem;
+            font-size: 2rem;
+        }
+
+        p.subtitle 
+        {
+            color: #D97171;
+            font-size: 0.9rem;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Form labels, inputs, and dropdowns */
+        label 
+        {
+            display: block;
+            margin-top: 1rem;
+            color: #73304F;
+            font-size: 0.85rem;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        select 
+        {
+            width: 100%;
+            padding: 0.6rem;
+            margin-top: 0.3rem;
+            border: 1px solid #D9A0AF;
+            border-radius: 0.4rem;
+            font-size: 0.9rem;
+            background-color: #FFFFFF;
+            color: #4A192C;
+            font-family: Georgia, serif;
+            box-sizing: border-box;
+        }
+
+        /* Submit button */
+        .btn 
+        {
+            background-color: #BF416F;
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            margin-top: 1.8rem;
+            border-radius: 1.25rem;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .btn:hover 
+        {
+            background-color: #A3335B;
+        }
+
+        /* White boxes holding the pictures on the right */
+        .pic-box 
+        {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .pic-box img 
+        {
+            width: 100%;
+            height: 9.5rem;
+            border-radius: 0.6rem;
+            object-fit: cover;
+            display: block;
+        }
+
+        .pic-box h3 
+        {
+            color: #73304F;
+            margin: 0.8rem 0 0.3rem 0;
+            font-size: 1rem;
+        }
+
+        .pic-box p 
+        {
+            color: #8C4A63;
+            font-size: 0.85rem;
+            margin: 0;
+            line-height: 1.4;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+        }
+
+        body {
+            background-color: #522238;
+            font-family: Georgia, serif;
+            padding: 1.25rem;
+        }
+
+        .clear1 {
+            clear: both;
+        }
+
+        .page-container {
+            width: 100%;
+            max-width: 56.25rem;
+            margin: 0 auto;
+            background-color: #F2D8DC;
+            border: 0.125rem solid #3B1626;
+            border-radius: 0.9375rem;
+            overflow: hidden;
+        }
+
+        .top-header {
+            background-color: #3B1626;
+            padding: 0.9375rem 1.5625rem;
+        }
+
+        .logo-box {
+            float: left;
+            background-color: #888888;
+            border: 0.0625rem dashed #CCCCCC;
+            border-radius: 0.375rem;
+            width: 6.25rem;
+            height: 2rem;
+        }
+
+        .menu-box {
+            float: right;
+            padding-top: 0.5rem;
+        }
+
+        .menu-box a {
+            color: #F2D8DC;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .menu-box a:hover {
+            color: #BF416F;
+        }
+
+        .hero-board {
+            background-color: #777777;
+            border-bottom: 0.125rem dashed #CCCCCC;
+            height: 15.625rem;
+            padding: 3.125rem 1.25rem;
+            text-align: center;
+            color: #FFFFFF;
+        }
+
+        .hero-board h1 {
+            font-size: 2.2em;
+            margin-bottom: 0.625rem;
+            color: #FFFFFF;
+        }
+
+        .hero-board p {
+            font-size: 1.1em;
+            color: #EEEEEE;
+        }
+
+        .genre-section {
+            background-color: #8F3D63;
+            padding: 0.9375rem 1.5625rem;
+            text-align: center;
+        }
+
+        .genre-section h3 {
+            color: #F2D8DC;
+            margin-bottom: 0.625rem;
+        }
+
+        .genre-box {
+            display: inline-block;
+            width: 18%;
+            background-color: #F2D8DC;
+            border: 0.0625rem solid #3B1626;
+            border-radius: 0.5rem;
+            padding: 0.625rem;
+            margin: 0 1%;
+            text-align: center;
+        }
+
+        .grey-icon-box {
+            width: 2.25rem;
+            height: 2.25rem;
+            background-color: #999999;
+            border: 0.0625rem dashed #555555;
+            border-radius: 0.375rem;
+            margin: 0 auto 0.5rem auto;
+        }
+
+        .genre-box span {
+            color: #522238;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        .columns-section {
+            padding: 1.5625rem;
+        }
+
+        .col-box {
+            float: left;
+            width: 31%;
+            margin-right: 3.5%;
+            background-color: #FFFFFF;
+            border: 0.0625rem solid #D9A0AF;
+            border-radius: 0.625rem;
+            padding: 0.9375rem;
+            text-align: center;
+        }
+
+        .last-col {
+            margin-right: 0;
+        }
+
+        .col-box h2 {
+            color: #BF416F;
+            font-size: 1.2em;
+            margin-bottom: 0.9375rem;
+        }
+
+        .item-box {
+            background-color: #F2D8DC;
+            border: 0.0625rem solid #D9A0AF;
+            border-radius: 0.375rem;
+            padding: 0.625rem;
+            margin-bottom: 0.625rem;
+            color: #73304F;
+            font-size: 0.9em;
+        }
+
+        .grey-pic-box {
+            background-color: #888888;
+            border: 0.0625rem dashed #555555;
+            border-radius: 0.375rem;
+            height: 5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-footer {
+            background-color: #3B1626;
+            padding: 1.25rem;
+            text-align: center;
+            border-top: 0.125rem solid #8F3D63;
+        }
+
+        .sitemap-links {
+            margin-bottom: 0.625rem;
+        }
+
+        .sitemap-links a {
+            color: #F2D8DC;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: bold;
+            margin: 0 0.5rem;
+        }
+
+        .sitemap-links a:hover {
+            text-decoration: underline;
+        }
+
+        .big-sitemap-link a {
+            color: #BF416F;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .big-sitemap-link a:hover {
+            text-decoration: underline;
+        }

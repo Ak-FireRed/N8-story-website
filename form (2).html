@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>N8 Story - Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+
+    <table class="main-card">
+        <tr>
+            <!-- LEFT SIDE: Sign Up Form -->
+            <td class="left-side">
+                <div class="signin-container">
+                    <a class="back-link" href="#">&larr; Back</a>
+                    <a class="signin" href="#">Already a member? Sign in</a>
+                </div>
+
+                <h1>N8 Story</h1>
+                <p class="subtitle">Secure your connection with N8-Story</p> 
+
+                <form>
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name">
+
+                    <label>Email Address</label>
+                    <input type="email" placeholder="you@example.com">
+
+                    <label>Password</label>
+                    <input type="password">
+
+                    <label>Retype Password</label>
+                    <input type="password">
+
+                    <label>Date of Birth</label>
+                    <input type="date">
+
+                    <!-- Dropdown for Favorite Genre -->
+                    <label>Favorite Book Genre</label>
+                    <select name="genre">
+                        <option value="">-- Select a Genre --</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="romance">Romance</option>
+                        <option value="scifi">Sci-Fi</option>
+                        <option value="mystery">Mystery</option>
+                        <option value="thriller">Thriller</option>
+                        <option value="historical">Historical Fiction</option>
+                        <option value="nonfiction">Non-Fiction</option>
+                        <option value="biography">Biography</option>
+                    </select>
+
+                    <!-- Dropdown for Country -->
+                    <label>Country of Origin</label>
+                    <select name="country">
+                        <option value="">-- Select your country --</option>
+                        <option value="ireland">Ireland</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="usa">United States</option>
+                        <option value="canada">Canada</option>
+                        <option value="australia">Australia</option>
+                        <option value="france">France</option>
+                        <option value="germany">Germany</option>
+                        <option value="japan">Japan</option>
+                        <option value="brazil">Brazil</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <br>
+                    <input class="btn" type="submit" value="Sign Up">
+                </form>
+            </td>
+
+            <!-- RIGHT SIDE: Pictures -->
+            <td class="right-side">
+                <div class="pic-box">
+                    <img src="library.jpg" alt="Library bookshelf">
+                    <h3>Your Digital Library</h3>
+                    <p>Organize and read your favorite stories anywhere.</p>
+                </div>
+
+                <div class="pic-box">
+                    <img src="images.jpg" alt="Phone with headphones">
+                    <h3>Your data, your rules</h3>
+                    <p>Your stories belong to you and stay private.</p>
+                </div>
+            </td>
+        </tr>
+
+        <!-- BOTTOM NAVIGATION / SITEMAP BAR -->
+        <tr>
+            <td colspan="2" class="bottom-nav">
+                <a href="#">Home</a> &bull;
+                <a href="#">Buy</a> &bull;
+                <a href="#">Cart</a> &bull;
+                <a href="#">Publish Page</a>
+            </td>
+        </tr>
+    </table>
+
+  </body>
+</html>
