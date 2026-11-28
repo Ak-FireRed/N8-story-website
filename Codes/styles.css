@@ -178,23 +178,27 @@
             margin: 0;
             line-height: 1.4;
         }
-        * {
+        * 
+        {
             margin: 0;
             padding: 0;
             box-sizing:border-box;
         }
 
-        body {
+        body 
+        {
             background-color: #522238;
             font-family: Georgia, serif;
             padding: 1.25rem;
         }
 
-        .clear1 {
+        .clr1
+        {
             clear: both;
         }
 
-        .page-container {
+        .page-box 
+        {
             width: 100%;
             max-width: 56.25rem;
             margin: 0 auto;
@@ -204,12 +208,14 @@
             overflow: hidden;
         }
 
-        .top-header {
+        .top-head
+        {
             background-color: #3B1626;
             padding: 0.9375rem 1.5625rem;
         }
 
-        .logo-box {
+        .logo-box 
+        {
             float: left;
             background-color: #888888;
             border: 0.0625rem dashed #CCCCCC;
@@ -218,22 +224,26 @@
             height: 2rem;
         }
 
-        .menu-box {
+        .m-box 
+        {
             float: right;
             padding-top: 0.5rem;
         }
 
-        .menu-box a {
+        .m-box a 
+        {
             color: #F2D8DC;
             text-decoration: none;
             font-weight: bold;
         }
 
-        .menu-box a:hover {
+        .m-box a:hover 
+        {
             color: #BF416F;
         }
 
-        .hero-board {
+        .h-board 
+        {
             background-color: #777777;
             border-bottom: 0.125rem dashed #CCCCCC;
             height: 15.625rem;
@@ -242,21 +252,43 @@
             color: #FFFFFF;
         }
 
-        .hero-board h1 {
+        .h-board h1 
+        {
             font-size: 2.2em;
             margin-bottom: 0.625rem;
             color: #FFFFFF;
         }
 
-        .hero-board p {
+        .h-board p 
+        {
             font-size: 1.1em;
             color: #EEEEEE;
         }
 
-        .genre-section {
+        .genre-section 
+        {
             background-color: #8F3D63;
             padding: 0.9375rem 1.5625rem;
             text-align: center;
+        }
+        
+        .genre-s-box
+        {
+            width: 100%;
+            overflow:auto;
+        }
+
+        .genre-tracking
+        {
+            width:150rem;
+            text-align:left;
+        }
+
+        .genre-tracking .genre-box
+        {
+            display:inline-block;
+            width:8.5rem;
+            margin-right:0.5rem;
         }
 
         .genre-section h3 {
@@ -340,11 +372,11 @@
             border-top: 0.125rem solid #8F3D63;
         }
 
-        .sitemap-links {
+        .stmp-links {
             margin-bottom: 0.625rem;
         }
 
-        .sitemap-links a {
+        .stmp-links a {
             color: #F2D8DC;
             text-decoration: none;
             font-size: 0.875rem;
@@ -352,17 +384,70 @@
             margin: 0 0.5rem;
         }
 
-        .sitemap-links a:hover {
+        .stmp-links a:hover {
             text-decoration: underline;
         }
 
-        .big-sitemap-link a {
+        .big-stmp-link a {
             color: #BF416F;
             text-decoration: none;
             font-size: 0.85rem;
             font-weight: bold;
         }
 
-        .big-sitemap-link a:hover {
+        .big-stmp-link a:hover {
             text-decoration: underline;
         }
+        .content-section 
+        {
+            background-color: #F2D8DC;
+            border: 0.0625rem solid #D9A0AF;
+            border-radius: 0.625rem;
+            margin: 1.5625rem;
+            padding: 2rem;
+        }
+
+        .content-section h2 
+        {
+            color: #BF416F;
+            font-size: 1.4em;
+            margin-bottom: 1rem;
+        }
+
+        .content-section p 
+        {
+            color: #522238;
+            font-size: 0.95em;
+            line-height: 1.6;
+            margin-bottom: 1.2rem;
+        }
+        .features-box {
+            background-color: #8F3D63;
+            border: 0.0625rem solid #3B1626;
+            border-radius: 0.625rem;
+            margin: 1.5625rem;
+            padding: 2rem;
+        }
+
+        .features-box h2 {
+            color: #F2D8DC;
+            font-size: 1.4em;
+            margin-bottom: 1rem;
+        }
+
+        .features-box ul {
+            list-style-type: disc;
+            padding-left: 1.5rem;
+        }
+
+        .features-box li {
+            color: #FFFFFF;
+            font-size: 0.95em;
+            line-height: 1.6;
+            margin-bottom: 0.9rem;
+        }
+
+        .features-box strong {
+            color: #F2D8DC;
+        }
+                        
